@@ -214,9 +214,9 @@
         "operation": "get",
         "calendar": {
           "__rl": true,
-          "value": "talhatalha1971@gmail.com",
+          "value": "your-email@example.com",
           "mode": "list",
-          "cachedResultName": "talhatalha1971@gmail.com"
+          "cachedResultName": "your-email@example.com"
         },
         "eventId": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Event_ID', ``, 'string') }}",
         "options": {}

@@ -207,9 +207,9 @@
         "operation": "get",
         "calendar": {
           "__rl": true,
-          "value": "talhatalha1971@gmail.com",
+          "value": "your-email@example.com",
           "mode": "list",
-          "cachedResultName": "talhatalha1971@gmail.com"
+          "cachedResultName": "your-email@example.com"
         },
         "eventId": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Event_ID', ``, 'string') }}",
         "options": {}
@@ -234,9 +234,9 @@
         "operation": "delete",
         "calendar": {
           "__rl": true,
-          "value": "talhatalha1971@gmail.com",
+          "value": "your-email@example.com",
           "mode": "list",
-          "cachedResultName": "talhatalha1971@gmail.com"
+          "cachedResultName": "your-email@example.com"
         },
         "eventId": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Event_ID', ``, 'string') }}",
         "options": {
@@ -264,9 +264,9 @@
         "toolDescription": "Use this tool to Create an event on Google Calendar",
         "calendar": {
           "__rl": true,
-          "value": "talhatalha1971@gmail.com",
+          "value": "your-email@example.com",
           "mode": "list",
-          "cachedResultName": "talhatalha1971@gmail.com"
+          "cachedResultName": "your-email@example.com"
         },
         "start": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Start', `The start date & time of the meeting in ISO format`, 'string') }}",
         "end": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('End', `The end date & time of the meeting in ISO format`, 'string') }}",
@@ -296,9 +296,9 @@
         "operation": "getAll",
         "calendar": {
           "__rl": true,
-          "value": "talhatalha1971@gmail.com",
+          "value": "your-email@example.com",
           "mode": "list",
-          "cachedResultName": "talhatalha1971@gmail.com"
+          "cachedResultName": "your-email@example.com"
         },
         "limit": 10,
         "options": {}
@@ -323,9 +323,9 @@
         "operation": "update",
         "calendar": {
           "__rl": true,
-          "value": "talhatalha1971@gmail.com",
+          "value": "your-email@example.com",
           "mode": "list",
-          "cachedResultName": "talhatalha1971@gmail.com"
+          "cachedResultName": "your-email@example.com"
         },
         "eventId": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Event_ID', ``, 'string') }}",
         "updateFields": {
